@@ -1,0 +1,311 @@
+/**
+ * Smartaicategory AI Classifier - Bottom Buttons & Footer Styles
+ * Boutons uniformisés en bas de pages
+ */
+
+/* Footer / Bottom Buttons Container */
+.smart-ai-page-footer,
+.smart-ai-bottom-actions {
+    display: flex;
+    gap: 10px;
+    justify-content: flex-end;
+    align-items: center;
+    margin-top: 30px;
+    padding: 20px;
+    background: #f9f9f9;
+    border-top: 1px solid #e0e0e0;
+    border-radius: 0 0 6px 6px;
+    box-sizing: border-box;
+    flex-wrap: wrap;
+}
+
+.smart-ai-page-footer {
+    margin-left: -20px;
+    margin-right: -20px;
+    margin-bottom: -20px;
+    padding: 20px 20px;
+    width: calc(100% + 40px);
+}
+
+.smart-ai-page-footer.smart-ai-bottom-navigation {
+    position: relative;
+    display: block;
+    max-width: 1400px;
+    width: calc(100% - 40px);
+    margin: 24px auto 18px !important;
+    padding: 12px;
+    background: #fff;
+    border: 1px solid #dfe5ea;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, .06);
+}
+
+@media (max-width: 782px) {
+    .smart-ai-page-footer.smart-ai-bottom-navigation {
+        width: calc(100% - 20px);
+        margin: 16px auto !important;
+    }
+}
+
+.smart-ai-bottom-navigation-title {
+    display: block;
+    margin-bottom: 8px;
+    color: #52657a;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: .06em;
+    text-transform: uppercase;
+    text-align: center;
+}
+
+.smart-ai-bottom-navigation-buttons {
+    display: flex;
+    gap: 6px;
+    padding-bottom: 2px;
+    overflow-x: auto;
+    scrollbar-width: thin;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.smart-ai-page-footer.smart-ai-bottom-navigation .smart-ai-bottom-navigation-buttons .button {
+    flex: 0 0 auto;
+    min-height: 32px;
+    padding: 5px 9px;
+    font-size: 12px;
+}
+
+.smart-ai-page-footer.smart-ai-bottom-navigation .smart-ai-bottom-navigation-buttons .dashicons {
+    width: 16px;
+    height: 16px;
+    font-size: 16px;
+    line-height: 16px;
+}
+
+/* Buttons Styles */
+.smart-ai-page-footer .button,
+.smart-ai-bottom-actions .button {
+    margin: 0;
+    padding: 10px 20px;
+    min-height: 36px;
+    font-size: 14px;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    white-space: nowrap;
+}
+
+/* Primary Button */
+.smart-ai-page-footer .button-primary,
+.smart-ai-bottom-actions .button-primary {
+    background-color: #0073aa;
+    color: #fff;
+    border: 1px solid #0073aa;
+}
+
+.smart-ai-page-footer .button-primary:hover,
+.smart-ai-bottom-actions .button-primary:hover {
+    background-color: #005a87;
+    border-color: #005a87;
+    box-shadow: 0 2px 6px rgba(0, 115, 170, 0.3);
+}
+
+.smart-ai-page-footer .button-primary:focus,
+.smart-ai-bottom-actions .button-primary:focus {
+    outline: 2px solid #0073aa;
+    outline-offset: 2px;
+}
+
+/* Secondary Button */
+.smart-ai-page-footer .button-secondary,
+.smart-ai-bottom-actions .button-secondary {
+    background-color: #f5f5f5;
+    color: #333;
+    border: 1px solid #ddd;
+}
+
+.smart-ai-page-footer .button-secondary:hover,
+.smart-ai-bottom-actions .button-secondary:hover {
+    background-color: #e8e8e8;
+    border-color: #999;
+}
+
+/* Danger Button */
+.smart-ai-page-footer .button-danger,
+.smart-ai-bottom-actions .button-danger {
+    background-color: #dc3545;
+    color: #fff;
+    border: 1px solid #dc3545;
+}
+
+.smart-ai-page-footer .button-danger:hover,
+.smart-ai-bottom-actions .button-danger:hover {
+    background-color: #c82333;
+    border-color: #c82333;
+}
+
+/* Success Button */
+.smart-ai-page-footer .button-success,
+.smart-ai-bottom-actions .button-success {
+    background-color: #28a745;
+    color: #fff;
+    border: 1px solid #28a745;
+}
+
+.smart-ai-page-footer .button-success:hover,
+.smart-ai-bottom-actions .button-success:hover {
+    background-color: #218838;
+    border-color: #218838;
+}
+
+/* Large Button */
+.smart-ai-page-footer .button-large,
+.smart-ai-bottom-actions .button-large {
+    padding: 12px 24px;
+    min-height: 40px;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+/* Small Button */
+.smart-ai-page-footer .button-small,
+.smart-ai-bottom-actions .button-small {
+    padding: 6px 12px;
+    min-height: 30px;
+    font-size: 12px;
+}
+
+/* Disabled State */
+.smart-ai-page-footer .button:disabled,
+.smart-ai-bottom-actions .button:disabled,
+.smart-ai-page-footer .button[disabled],
+.smart-ai-bottom-actions .button[disabled] {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+/* Button Group */
+.smart-ai-button-group {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+
+.smart-ai-button-group.centered {
+    justify-content: center;
+    width: 100%;
+}
+
+.smart-ai-button-group.left {
+    justify-content: flex-start;
+    flex: 1;
+}
+
+.smart-ai-button-group.right {
+    justify-content: flex-end;
+    flex: 1;
+}
+
+/* Spacer */
+.smart-ai-button-spacer {
+    flex: 1;
+}
+
+/* Text-only actions */
+.smart-ai-page-footer a.text-action,
+.smart-ai-bottom-actions a.text-action {
+    color: #0073aa;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.2s ease;
+    padding: 10px 0;
+}
+
+.smart-ai-page-footer a.text-action:hover,
+.smart-ai-bottom-actions a.text-action:hover {
+    color: #005a87;
+    text-decoration: underline;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+    .smart-ai-page-footer,
+    .smart-ai-bottom-actions {
+        gap: 8px;
+        padding: 16px;
+    }
+
+    .smart-ai-page-footer .button,
+    .smart-ai-bottom-actions .button {
+        padding: 8px 16px;
+        min-height: 34px;
+        font-size: 13px;
+    }
+}
+
+@media (max-width: 768px) {
+    .smart-ai-page-footer,
+    .smart-ai-bottom-actions {
+        flex-direction: column;
+        justify-content: stretch;
+        gap: 10px;
+        padding: 16px;
+        width: auto;
+        margin-left: 0;
+        margin-right: 0;
+        margin-bottom: 0;
+    }
+
+    .smart-ai-page-footer .button,
+    .smart-ai-bottom-actions .button {
+        width: 100%;
+        padding: 10px 12px;
+        min-height: 36px;
+        font-size: 14px;
+        justify-content: center;
+    }
+
+    .smart-ai-button-group {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .smart-ai-button-group.left,
+    .smart-ai-button-group.right,
+    .smart-ai-button-group.centered {
+        justify-content: stretch;
+    }
+
+    .smart-ai-button-group.left .button,
+    .smart-ai-button-group.right .button,
+    .smart-ai-button-group.centered .button {
+        width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+    .smart-ai-page-footer,
+    .smart-ai-bottom-actions {
+        padding: 12px;
+        gap: 8px;
+    }
+
+    .smart-ai-page-footer .button,
+    .smart-ai-bottom-actions .button {
+        padding: 8px 10px;
+        min-height: 32px;
+        font-size: 12px;
+    }
+
+    .smart-ai-page-footer .button-large,
+    .smart-ai-bottom-actions .button-large {
+        padding: 10px 16px;
+        min-height: 36px;
+        font-size: 13px;
+    }
+}

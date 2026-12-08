@@ -1,0 +1,674 @@
+/* Dashboard */
+
+.smart_ai_category_classifier-dashboard-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    margin: 20px 0;
+}
+.smart_ai_category_classifier-stat-value {
+    white-space: nowrap;
+}
+.smart_ai_category_classifier-card {
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.smart_ai_category_classifier-card h2 {
+    margin: 0 0 12px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #50575e;
+}
+
+.smart_ai_category_classifier-card-value {
+    font-size: 32px;
+    line-height: 1;
+    font-weight: 700;
+    color: #2271b1;
+}
+
+/* Tables */
+
+.smart_ai_category_classifier-bulk-kpi {
+    margin: 20px 0;
+}
+
+.smart_ai_category_classifier-bulk-kpi td:last-child {
+    vertical-align: middle;
+}
+
+.smart_ai_category_classifier-groups-table,
+.smart_ai_category_classifier-rules-table {
+    margin-top: 15px;
+}
+
+.smart_ai_category_classifier-groups-table td,
+.smart_ai_category_classifier-rules-table td {
+    vertical-align: top;
+}
+
+.smart_ai_category_classifier-groups-table select[multiple] {
+    min-height: 240px;
+}
+
+/* Forms */
+
+.smart_ai_category_classifier-groups-table input[type="text"],
+.smart_ai_category_classifier-rules-table input[type="text"] {
+    width: 100%;
+}
+
+.smart_ai_category_classifier-rules-table select,
+.smart_ai_category_classifier-groups-table select {
+    max-width: 100%;
+}
+
+.smart_ai_category_classifier-rules-table input[type="checkbox"] {
+    margin-top: 8px;
+}
+
+/* Buttons */
+
+.smart_ai_category_classifier-delete-rule,
+.smart_ai_category_classifier-delete-group {
+    color: #b32d2e;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.smart_ai_category_classifier-delete-rule:hover,
+.smart_ai_category_classifier-delete-group:hover {
+    color: #8a2424;
+}
+
+#smart_ai_category_classifier-add-rule,
+#smart_ai_category_classifier-add-group {
+    margin-top: 10px;
+}
+
+.smart_ai_category_classifier-has-weight {
+    background: #fff8d6 !important;
+}
+
+/* Diagnostics */
+
+#smart_ai_category_classifier-import-json {
+    font-family: Consolas, Monaco, monospace;
+    min-height: 280px;
+}
+
+#smart_ai_category_classifier-import-file {
+    margin-top: 10px;
+}
+
+/* Notices */
+
+.notice.smart_ai_category_classifier-success {
+    border-left-color: #00a32a;
+}
+
+.notice.smart_ai_category_classifier-warning {
+    border-left-color: #dba617;
+}
+
+.notice.smart_ai_category_classifier-error {
+    border-left-color: #d63638;
+}
+
+/* Statistics table and category links */
+
+.smart_ai_category_classifier-stats-table th {
+    width: 280px;
+}
+
+.smart_ai_category_classifier-stats-table td {
+    font-weight: 600;
+}
+
+.smart-ai-category-link {
+    display: inline-block;
+    padding: 3px 8px;
+    margin: 2px;
+    border-radius: 4px;
+    background: #2271b1;
+    color: #fff !important;
+    text-decoration: none;
+    font-size: 12px;
+    line-height: 1.4;
+    transition: all 0.2s ease;
+}
+
+.smart-ai-category-link:hover {
+    background: #135e96;
+    transform: translateY(-1px);
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+}
+
+.smart_ai_category_classifier-stat-card.cost {
+    background: #eef8ff !important;
+}
+
+.smart_ai_category_classifier-stat-card.cost .smart_ai_category_classifier-stat-value {
+    color: #2271b1;
+    font-size: clamp(26px, 2.4vw, 34px);
+    font-variant-numeric: tabular-nums;
+    letter-spacing: -0.04em;
+}
+
+.smart_ai_category_classifier-stat-card.cost .smart_ai_category_classifier-stat-label {
+    max-width: 180px;
+    margin-right: auto;
+    margin-left: auto;
+}
+
+.sacc-confidence.high {
+    color: #00a32a;
+    font-weight: 700;
+}
+
+.sacc-confidence.medium {
+    color: #dba617;
+    font-weight: 700;
+}
+
+.sacc-confidence.low {
+    color: #d63638;
+    font-weight: 700;
+}
+
+/* Description text */
+
+.smart_ai_category_classifier-description {
+    color: #646970;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+/* Badges */
+
+.smart_ai_category_classifier-badge {
+    display: inline-block;
+    padding: 3px 8px;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 1.4;
+}
+
+.smart_ai_category_classifier-badge-success {
+    background: #dff7e3;
+    color: #006b21;
+}
+
+.smart_ai_category_classifier-badge-warning {
+    background: #fff8e5;
+    color: #996800;
+}
+
+.smart_ai_category_classifier-badge-error {
+    background: #fce8e6;
+    color: #b42318;
+}
+
+.smart_ai_category_classifier-badge-info {
+    background: #e7f3ff;
+    color: #005a9c;
+}
+
+/* Quick actions and weights toolbar */
+
+.smart_ai_category_classifier-actions {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 15px;
+}
+
+.smart_ai_category_classifier-actions .button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 60px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+#smart_ai_category_classifier-page-info {
+    font-weight: 600;
+}
+
+.smart_ai_category_classifier-weights-toolbar {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+}
+
+#smart_ai_category_classifier-weight-count {
+    margin-top: 10px;
+    font-weight: 600;
+    color: #2271b1;
+}
+
+#smart_ai_category_classifier-hide-zero {
+    margin-right: 6px;
+}
+
+#smart_ai_category_classifier-weight-search {
+    flex: 1;
+    min-width: 220px;
+    max-width: 450px;
+}
+
+.smart_ai_category_classifier-priority {
+    background: #fff8d6 !important;
+}
+
+@media screen and (max-width: 782px) {
+    .smart_ai_category_classifier-dashboard-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .smart_ai_category_classifier-card-value {
+        font-size: 28px;
+    }
+
+    .smart_ai_category_classifier-groups-table select[multiple] {
+        min-width: 100% !important;
+    }
+}
+
+/* Dashboard KPIs */
+
+.smart_ai_category_classifier-stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+    gap: 20px;
+    margin: 20px 0;
+}
+
+.smart_ai_category_classifier-stat-card {
+    display: flex;
+    min-width: 0;
+    min-height: 140px;
+    padding: 24px;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    overflow: hidden;
+    background: #fff;
+    border: 1px solid #d7e1e9;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(18, 53, 91, .07);
+}
+
+.smart_ai_category_classifier-stat-card .smart-ai-metric-icon {
+    display: inline-flex;
+    width: 32px;
+    height: 32px;
+    margin: 0 0 10px;
+    align-items: center;
+    justify-content: center;
+    font-size: 28px;
+    line-height: 1;
+}
+
+.smart_ai_category_classifier-stat-card.success {
+    background: #f4fcf4;
+}
+
+.smart_ai_category_classifier-stat-card.rejected {
+    background: #fffaf0;
+}
+
+.smart_ai_category_classifier-stat-card.error {
+    background: #fff5f5;
+    color: #1d2939;
+}
+
+.smart_ai_category_classifier-stat-card.error .smart_ai_category_classifier-stat-value,
+.smart_ai_category_classifier-stat-card.error .smart_ai_category_classifier-stat-label {
+    color: #1d2939;
+}
+
+.smart_ai_category_classifier-stat-value {
+    display: block;
+    max-width: 100%;
+    font-size: clamp(26px, 3vw, 38px);
+    font-weight: 700;
+    line-height: 1.1;
+    overflow-wrap: anywhere;
+}
+
+.smart_ai_category_classifier-stat-label {
+    display: block;
+    margin-top: 8px;
+    line-height: 1.35;
+    text-wrap: balance;
+}
+
+.smart_ai_category_classifier-log-viewer {
+    background: #f6f7f7;
+    color: #1d2327;
+    border: 1px solid #c3c4c7;
+    border-radius: 8px;
+    padding: 20px;
+    max-height: 800px;
+    overflow: auto;
+    white-space: pre-wrap;
+    font-family: Consolas, Monaco, monospace;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.smart_ai_category_classifier-dashboard-card,
+.smart_ai_category_classifier-card {
+    background: #fff;
+    border: 1px solid #dcdcde;
+    border-radius: 8px;
+    padding: 20px;
+}
+
+/* Bulk reclassification */
+
+.smart_ai_category_classifier-bulk-layout {
+    display: grid;
+    grid-template-columns: 340px 1fr;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+@media (max-width: 1200px) {
+    .smart_ai_category_classifier-bulk-layout {
+        grid-template-columns: 1fr;
+    }
+}
+
+.smart_ai_category_classifier-bulk-form,
+.smart_ai_category_classifier-log-card {
+    background: #fff;
+    border: 1px solid #dcdcde;
+    border-radius: 8px;
+    padding: 20px;
+}
+
+.smart_ai_category_classifier-bulk-form,
+.smart_ai_category_classifier-log-card,
+.smart_ai_category_classifier-card {
+    box-sizing: border-box;
+}
+
+.smart_ai_category_classifier-bulk-stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 16px;
+    margin-bottom: 20px;
+}
+
+.smart_ai_category_classifier-bulk-stat {
+    background: #fff;
+    border: 1px solid #dcdcde;
+    border-radius: 8px;
+    padding: 20px;
+    text-align: center;
+}
+
+.smart_ai_category_classifier-bulk-stat-value {
+    display: block;
+    font-size: 32px;
+    font-weight: 700;
+    line-height: 1;
+    color: #2271b1;
+}
+
+.smart_ai_category_classifier-bulk-stat-label {
+    display: block;
+    margin-top: 8px;
+    color: #646970;
+    font-size: 13px;
+}
+
+#smart_ai_category_classifier-bulk-progress-wrapper {
+    margin-top: 20px;
+}
+
+.smart_ai_category_classifier-progress {
+    width: 100%;
+    height: 20px;
+    background: #f0f0f1;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.smart_ai_category_classifier-progress-bar {
+    height: 100%;
+    width: 0;
+    background: #2271b1;
+    transition: width 0.3s ease;
+}
+
+.smart_ai_category_classifier-log-card {
+    margin-top: 20px;
+}
+
+.smart_ai_category_classifier-log {
+    max-height: 500px;
+    overflow-y: auto;
+    font-family: Consolas, Monaco, monospace;
+}
+
+.smart_ai_category_classifier-log-entry {
+    padding: 6px 0;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.smart_ai_category_classifier-log-success {
+    color: #46b450;
+}
+
+.smart_ai_category_classifier-log-error {
+    color: #d63638;
+}
+
+.smart_ai_category_classifier-pagination {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+/* History and weights tables */
+
+.smart_ai_category_classifier-history-charts {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    margin: 20px 0;
+}
+
+.smart_ai_category_classifier-history-charts .smart_ai_category_classifier-card {
+    min-width: 0;
+    height: 400px;
+    overflow: hidden;
+}
+
+.smart_ai_category_classifier-history-charts canvas {
+    width: 100% !important;
+    height: 320px !important;
+    max-height: 320px !important;
+}
+
+.smart_ai_category_classifier-performance-card {
+    background: #fff;
+    border: 1px solid #dcdcde;
+    border-radius: 8px;
+    padding: 20px;
+    margin-top: 20px;
+    overflow-x: auto;
+}
+
+.smart_ai_category_classifier-table-wrapper {
+    overflow-x: auto;
+}
+
+.smart_ai_category_classifier-history-table {
+    width: 100%;
+    table-layout: fixed;
+}
+
+.smart_ai_category_classifier-history-table td,
+.smart_ai_category_classifier-history-table th {
+    word-break: break-word;
+}
+
+.smart_ai_category_classifier-weights-table-wrapper {
+    max-height: 70vh;
+}
+
+.smart_ai_category_classifier-weights-table {
+    width: 100%;
+    table-layout: fixed;
+}
+
+.smart_ai_category_classifier-weights-table td {
+    word-break: break-word;
+}
+
+.smart_ai_category_classifier-weights-table thead th {
+    position: sticky;
+    top: 0;
+    background: #fff;
+    z-index: 10;
+}
+
+/* Dashboard layout and charts */
+
+.smart_ai_category_classifier-dashboard-layout {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.smart_ai_category_classifier-main {
+    min-width: 0;
+}
+
+.smart_ai_category_classifier-sidebar {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.smart_ai_category_classifier-dashboard-chart {
+    position: relative;
+    min-width: 0;
+    height: 340px;
+    background: #fff;
+    border: 1px solid #dcdcde;
+    border-radius: 8px;
+    padding: 20px;
+    overflow: hidden;
+    box-sizing: border-box;
+}
+
+.smart_ai_category_classifier-dashboard-chart h2 {
+    margin-bottom: 12px;
+}
+
+.smart_ai_category_classifier-dashboard-chart canvas {
+    display: block;
+    width: 100% !important;
+    height: 270px !important;
+    max-height: 270px !important;
+}
+
+@media (max-width: 782px) {
+    .smart_ai_category_classifier-stats {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .smart_ai_category_classifier-stat-card {
+        min-height: 120px;
+        padding: 16px 10px;
+    }
+
+    .smart_ai_category_classifier-dashboard-chart {
+        height: 300px;
+    }
+
+    .smart_ai_category_classifier-dashboard-chart canvas {
+        height: 230px !important;
+        max-height: 230px !important;
+    }
+}
+
+@media (max-width: 480px) {
+    .smart_ai_category_classifier-stats {
+        grid-template-columns: 1fr;
+    }
+}
+
+.smart_ai_category_classifier-health-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 8px 0;
+    border-bottom: 1px solid #f0f0f1;
+}
+
+.smart_ai_category_classifier-recent {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.smart_ai_category_classifier-recent-item {
+    padding: 12px;
+    border: 1px solid #dcdcde;
+    border-radius: 8px;
+    background: #fff;
+}
+
+.smart_ai_category_classifier-recent-title {
+    font-weight: 600;
+    margin-bottom: 6px;
+}
+
+.smart_ai_category_classifier-recent-title a {
+    text-decoration: none;
+}
+
+.smart_ai_category_classifier-recent-categories {
+    color: #646970;
+    font-size: 13px;
+}
+
+@media (max-width: 1200px) {
+    .smart_ai_category_classifier-dashboard-layout {
+        grid-template-columns: 1fr;
+    }
+}
+.smart_ai_category_classifier-provider-result.is-skipped {
+    opacity: .72;
+    background: #f6f7f7;
+}
+/* FREE upgrade and license pages */
+.smart-ai-upgrade-card {
+    text-align: center;
+}
+
+.smart-ai-upgrade-card .button,
+.smart_ai_category_classifier-card .smart-ai-button-group .button {
+    margin: 6px;
+}
+
+.smart-ai-license-steps {
+    margin-left: 1.4em;
+    line-height: 1.7;
+}
+
+.smart-ai-license-steps li {
+    margin-bottom: 10px;
+}
